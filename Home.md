@@ -1,7 +1,4 @@
-
-<p align="center">
-  <img src="parqueadero.png" alt="SOMALU - Sistema de control de parqueadero" width="100%">
-</p>
+![Banner SOMALU](parqueadero.png)
 
 
 > Una solución híbrida de alto rendimiento para la simulación, monitoreo y gestión automatizada de un parqueadero de **20 celdas**, combinando la velocidad de procesamiento en **C++** con la flexibilidad de una interfaz gráfica moderna en **Python (Tkinter)**.
