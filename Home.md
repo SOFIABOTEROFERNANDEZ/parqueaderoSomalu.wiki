@@ -1,5 +1,4 @@
-
-<img width="1920" height="1080" alt="parqueadero" src="https://github.com/user-attachments/assets/3ab5d9c1-4c9b-4192-ae18-9ee218a4ce65" />
+![Banner SOMALU](parqueadero.png)
 
 > Una solución híbrida de alto rendimiento para la simulación, monitoreo y gestión automatizada de un parqueadero de **20 celdas**, combinando la velocidad de procesamiento en **C++** con la flexibilidad de una interfaz gráfica moderna en **Python (Tkinter)**.
 
