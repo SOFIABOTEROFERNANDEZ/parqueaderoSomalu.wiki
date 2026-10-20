@@ -1,9 +1,8 @@
 <p align="center">
-  <img src="
-<img width="1920" height="1080" alt="parqueadero" src="https://github.com/user-attachments/assets/de055320-3961-467c-9f24-a683bd89dbf5" />
-" width="100%">
+  <img src="https://github.com/user-attachments/assets/b98adc2c-7765-492a-a8e9-a488f396138c" width="100%">
 </p>
-> Una solución híbrida de alto rendimiento para la simulación, monitoreo y gestión automatizada de un parqueadero de **20 celdas**, combinando la velocidad de procesamiento en **C++** con la flexibilidad de una interfaz gráfica moderna en **Python (Tkinter)**.
+> Una solución híbrida de alto rendimiento para la simulación, monitoreo y gestión
+ automatizada de un parqueadero de **20 celdas**, combinando la velocidad de procesamiento en **C++** con la flexibilidad de una interfaz gráfica moderna en **Python (Tkinter)**.
 
 ---
 
